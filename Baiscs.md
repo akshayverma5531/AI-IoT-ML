@@ -20,5 +20,5 @@ $$E_{tx}(k, d) = E_{elec} \cdot k + \epsilon_{amp} \cdot k \cdot d^2$$
 ## 4. Diagram
 ![WSN Architecture](hello.jfif)
 ## Course Index
-* ![Lecture 01: Introduction to WSN](Phto.jfif)
+* ![Lecture 01: Introduction to WSN](Photo.jfif)
 * [Lecture 02: Cluster Routing](unit-1-fundamentals/lecture-02-routing.md)
