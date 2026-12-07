@@ -18,7 +18,7 @@ $$E_{tx}(k, d) = E_{elec} \cdot k + \epsilon_{amp} \cdot k \cdot d^2$$
 | PEGASIS | Chain-based | High | Moderate |
 
 ## 4. Diagram
-![WSN Architecture](../images/wsn-architecture.png)
+![WSN Architecture](Photo.jfif)
 ## Course Index
 * [Lecture 01: Introduction to WSN](Basics.md)
 * [Lecture 02: Cluster Routing](unit-1-fundamentals/lecture-02-routing.md)
