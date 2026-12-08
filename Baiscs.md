@@ -20,13 +20,13 @@
 4. **Pull**: Downloading the latest changes from GitHub down to your computer.
 5. **Branch**: **A separate copy of your project** where you can safely build new features **without affecting the main version**.
 
-# Fork vs. Branch vs. Clone
+# 3. Fork vs. Branch vs. Clone
 
 | Term | Where it happens | What it does | Best used when... |
 | :--- | :--- | :--- | :--- |
-| **Fork** | On GitHub (cloud) | Copies someone else's repo into **your GitHub account** | You don't have permission to edit the original project |
-| **Branch** | Inside a single repo | Creates a separate timeline within the **same project** | You are working on your own repo or are an approved teammate |
-| **Clone** | From GitHub to your PC | Downloads a repo onto **your local computer** | You want to edit the files on your machine using Git |
+| **Fork** | On GitHub (**cloud**) | Copies **someone else's repo** into **your GitHub account** | You don't have permission to edit the original project |
+| **Branch** | **Inside a single repo** | Creates a separate timeline within the **same project** | You are working on **your own repo** or are an approved teammate |
+| **Clone** | **From GitHub to your PC** | Downloads a repo onto **your local computer** | You want to edit the files on your machine using Git |
 
 
 ## 2. Core Equations
