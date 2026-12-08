@@ -1,15 +1,15 @@
-# Git and Github
-## Git 
+# 1. Git and Github
+## 1.1 Git 
 1. It is a **free tool** on your computer that tracks changes in your files over time (**version control system**).
 2. Instead of saving messy copies of your work like project_v1, project_v2, and project_final, Git lets you keep one main project folder and records every change you make.
 3. **Time machine for your work:** You can take "snapshots" of your project at any point and roll back to an older version if you make a mistake.
 4. **Safe experimenting:-** You can create a separate "branch" to test a new idea without breaking your main project, then merge it back in if it works.
 5. **Works offline:-**. Git runs locally on your computer, so you do not need an internet connection to track your changes.
-## GitHub
+## 1.2 GitHub
 1. It is a **cloud-based hosting platform** built around Git. Once you track your project locally with Git, you upload it to GitHub.
 2. **Cloud backup**:- Your code is stored safely online, so you can access it from any computer.
-• **Team collaboration**: - Multiple people can download the same project, work on different parts at the same time, and review each other's changes before combining them.
-• **Developer portfolio**:- Many programmers use GitHub to showcase their projects to employers or contribute to free, open-source software.
+3. **Team collaboration**: - Multiple people can download the same project, work on different parts at the same time, and review each other's changes before combining them.
+4. **Developer portfolio**:- Many programmers use GitHub to showcase their projects to employers or contribute to free, open-source software.
 
 
 ## 2. Core Equations
