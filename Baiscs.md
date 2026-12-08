@@ -1,4 +1,4 @@
-# 1. Git and Github
+# 1. Git and GitHub
 ## 1.1 Git 
 1. It is a **free tool** on your computer that tracks changes in your files over time (**version control system**).
 2. Instead of saving messy copies of your work like project_v1, project_v2, and project_final, Git lets you keep one main project folder and records every change you make.
@@ -10,6 +10,15 @@
 2. **Cloud backup**:- Your code is stored safely online, so you can access it from any computer.
 3. **Team collaboration**: - Multiple people can download the same project, work on different parts at the same time, and review each other's changes before combining them.
 4. **Developer portfolio**:- Many programmers use GitHub to showcase their projects to employers or contribute to free, open-source software.
+
+
+# 2. Essential Beginner Terms for Git and GitHub
+
+1. **Repository (Repo)**: Your project **folder**, including all its files and the entire history of changes made to them.
+2. **Commit**: A saved snapshot of your project at a specific moment in time, along with a short note describing what you changed.
+3. **Push**: Uploading your saved commits from your computer up to GitHub.
+4. **Pull**: Downloading the latest changes from GitHub down to your computer.
+5. **Branch**: **A separate copy of your project** where you can safely build new features **without affecting the main version**.
 
 
 ## 2. Core Equations
