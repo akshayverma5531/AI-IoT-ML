@@ -43,7 +43,7 @@
 2. **Makes teamwork organized**: Everyone can see who changed what, discuss ideas right next to the specific lines of code, and keep a clear record of decisions.
 3. **Powers open-source contributions**: Even if you do not have permission to edit someone else's repository directly, you can copy it (fork it), make improvements, and submit a pull request for them to accept.
 
-# 5 Cloud
+# 5. Cloud
 **"The cloud" simply means storing and accessing data, files, and programs over the internet instead of on your computer's local hard drive.**
 
 When something is "in the cloud," it actually lives on massive, powerful computers (called **servers**) located in secure data centers around the world, managed by companies like Microsoft, Google, or Amazon.
