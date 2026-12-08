@@ -28,22 +28,22 @@
 | **Branch** | **Inside a single repo** | Creates a separate timeline within the **same project** | You are working on **your own repo** or are an approved teammate |
 | **Clone** | **From GitHub to your PC** | Downloads a repo onto **your local computer** | You want to edit the files on your machine using Git |
 
-# How/Why Pull request
+# 4. How/Why Pull request
 **A pull request (PR) is a formal request on GitHub asking a project's maintainers to review your proposed changes and merge them into the main project.**
 **Eg.** When you finish writing new code or fixing a bug on your own separate branch (or your own copy of a project), you open a pull request. Essentially, you are saying: "Here are the changes I made—please review them and 'pull' them into the official codebase."
-## How Pull request works
+## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
 2. **Make and push changes**: You edit the files on your computer, commit your snapshots, and push them up to GitHub.
 3. **Open a pull request**: On GitHub, you select your branch and compare it against the main branch, adding a title and description explaining what you changed and why.
 4. **Review and discuss**: Teammates or project owners look over your exact line-by-line changes, leave comments, or suggest improvements.
 5. **Merge (or close)**: Once everyone approves, the maintainer clicks Merge, combining your work into the main project.
 
-## Why Pull request
+## 4.2 Why Pull request
 1. **Prevents broken code**: Changes are double-checked by humans and automated tests before going live.
 2. **Makes teamwork organized**: Everyone can see who changed what, discuss ideas right next to the specific lines of code, and keep a clear record of decisions.
 3. **Powers open-source contributions**: Even if you do not have permission to edit someone else's repository directly, you can copy it (fork it), make improvements, and submit a pull request for them to accept.
 
-# Cloud
+# 5 Cloud
 **"The cloud" simply means storing and accessing data, files, and programs over the internet instead of on your computer's local hard drive.**
 
 When something is "in the cloud," it actually lives on massive, powerful computers (called **servers**) located in secure data centers around the world, managed by companies like Microsoft, Google, or Amazon.
