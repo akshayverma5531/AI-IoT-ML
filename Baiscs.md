@@ -1,6 +1,12 @@
-# Lecture 01: Introduction to Wireless Sensor Networks
+# Lecture 01: What is Git and Github
+## Git:- 
+1. It is a free tool on your computer that tracks changes in your files over time (**version control system**).
+2. Instead of saving messy copies of your work like project_v1, project_v2, and project_final, Git lets you keep one main project folder and records every change you make.
+3. **Time machine for your work:** You can take "snapshots" of your project at any point and roll back to an older version if you make a mistake.
+4. **Safe experimenting:-** You can create a separate "branch" to test a new idea without breaking your main project, then merge it back in if it works.
+5. **Works offline:-**. Git runs locally on your computer, so you do not need an internet connection to track your changes.
+## GitHub:- 
 
-**Date:** December 7, 2026 | **Topic:** Network Architecture & Energy Models
 
 ## 1. Key Concepts
 * **Sensor Node:** Consists of sensing, processing, transceiver, and power units.
