@@ -42,6 +42,21 @@
 1. **Prevents broken code**: Changes are double-checked by humans and automated tests before going live.
 2. **Makes teamwork organized**: Everyone can see who changed what, discuss ideas right next to the specific lines of code, and keep a clear record of decisions.
 3. **Powers open-source contributions**: Even if you do not have permission to edit someone else's repository directly, you can copy it (fork it), make improvements, and submit a pull request for them to accept.
+
+# Cloud
+**"The cloud" simply means storing and accessing data, files, and programs over the internet instead of on your computer's local hard drive.**
+
+When something is "in the cloud," it actually lives on massive, powerful computers (called **servers**) located in secure data centers around the world, managed by companies like Microsoft, Google, or Amazon.
+
+## Local vs. Cloud in Everyday Life
+
+| Feature | Local (Your Computer) | The Cloud (Internet) |
+| :--- | :--- | :--- |
+| **Where files live** | Your laptop's hard drive or phone storage | Remote servers accessed via the internet |
+| **Access** | Only on that specific device | From any device with an internet connection |
+| **Examples** | Files on your Desktop, local Git folders | GitHub, Google Drive, iCloud, Netflix, Gmail |
+| **If your laptop breaks** | Files may be lost forever | Files stay safe and backed up online |
+
   
 ## 2. Core Equations
 Inline math uses single dollar signs, such as $E_{tx}(k, d)$. Block equations use double dollar signs:
