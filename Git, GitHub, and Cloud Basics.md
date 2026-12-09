@@ -29,7 +29,7 @@
 | **Clone** | **From GitHub to your PC** | Downloads a repo onto **your local computer** | You want to edit the files on your machine using Git |
 
 # 4. How/Why Pull request
-**A pull request (PR) is a formal request (<u>underline text</u> GitHub feature) on GitHub asking a project's maintainers to review your proposed changes and merge them into the main project.**
+**A pull request (PR) is a formal request (<ins> GitHub feature</ins>) on GitHub asking a project's maintainers to review your proposed changes and merge them into the main project.**
 **Eg.** When you finish writing new code or fixing a bug on your own separate branch (or your own copy of a project), you open a pull request. Essentially, you are saying: "Here are the changes I made—please review them and 'pull' them into the official codebase."
 ## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
