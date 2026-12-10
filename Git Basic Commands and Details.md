@@ -1,2 +1,2 @@
 # Pull Request (PR) Creation:-
-open CMD -> mkdir D:\AI-IoT-ML -> cd AI-IoT-ML
+1. open CMD -> mkdir D:\AI-IoT-ML -> cd AI-IoT-ML -> git clone link -> 
