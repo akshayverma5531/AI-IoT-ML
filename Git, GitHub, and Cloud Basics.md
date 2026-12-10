@@ -36,9 +36,9 @@
 
 ```mermaid
 flowchart LR
-    DSP["clone/copy into<br/>PC"] --> RG["go inside cloned repo"]
-    DE["git clone github URL"] --> DSP
-    BA["cd AI-IoT-ML"] --> RG
+    DSP("clone/copy into<br/>PC") --> RG("go inside cloned repo") --> RG("download latest code from github of main branch")
+    DE("git clone github URL") --> DSP
+    BA("cd AI-IoT-ML") --> RG
 ```
 ## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
