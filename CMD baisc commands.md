@@ -9,4 +9,4 @@
 
 5. Jump To your user **Home directory** ->   cd ~    ( To **current drive** ->  cd \ )   -> Enter
 
-6. To make cmd screen clear -> clear
+6. To make cmd screen clear -> cls
