@@ -1,3 +1,4 @@
+**Note:** **cd** in CMD means -> current directory
 1. To **open CMD** ->   window+R ->   cmd -> enter
 
 2. To **go inside drive**/folder ->   D: -> enter
