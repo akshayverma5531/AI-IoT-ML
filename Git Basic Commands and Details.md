@@ -4,7 +4,7 @@
 4. To create new file in this new branch - > notepad login.html
 5. git add . stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit.
 
-   Breakdown of the Command
+   **Breakdown of the Command:**
 
    **git**- add moves changes from your working directory into Git's staging area (index), telling Git which updates to include in the next snapshot.
 
