@@ -33,6 +33,7 @@
 **Eg.** When you finish writing new code or fixing a bug on your own separate branch (or your own copy of a project), you open a pull request. Essentially, you are saying: "Here are the changes I made—please review them and 'pull' them into the official codebase."
 ![Pull Request (PR) Link](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
 [![Pull Request (PR)](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
+1. Complete Python Playlist In English: [![YouTube Video](https://img.shields.io/badge/YouTube-Video-brightgreen)](https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID)
 ## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
 2. **Make and push changes**: You edit the files on your computer, commit your snapshots, and push them up to GitHub.
