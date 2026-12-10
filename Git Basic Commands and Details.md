@@ -2,8 +2,11 @@
 2. To download main branch to your pc - > git pull origin main
 3. To create new branch inside your main branch -> git checkout -b new-branch
 4. To create new file in this new branch - > notepad login.html
-5. 
+5. git add . stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit.
+## Breakdown of the Command
+## git- add moves changes from your working directory into Git's staging area (index), telling Git which updates to include in the next snapshot.
 
+## . - (dot) represents your current folder and everything nested inside it (excluding anything listed in .gitignore).
 
 
 
