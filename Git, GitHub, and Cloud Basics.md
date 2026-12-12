@@ -37,7 +37,7 @@
 ```mermaid
 graph TD
     %% Styling Definitions
-    classDef default fill:#ffffff,stroke:#000000,stroke-width:1px,rx:10px,ry:10px,color:#000000,font-weight:bold,font-family:'Segoe UI',Arial,sans-serif;
+    classDef default fill:#ffffff,stroke:#000000,stroke-width:1px,rx:10px,ry:10px,color:#000000,font-weight:bold,font-family:'Segoe UI',Arial,sansserif;
     classDef discussion fill:#990055,stroke:#990055,stroke-width:1px,rx:10px,ry:10px,color:#ffffff,font-weight:bold;
     classDef database fill:#ffffff,stroke:#70B5F5,stroke-width:1px,rx:0px,ry:0px,color:#000000,font-weight:bold;
     classDef cloud fill:#ffffff,stroke:#000000,stroke-width:1px,color:#000000,font-weight:bold;
