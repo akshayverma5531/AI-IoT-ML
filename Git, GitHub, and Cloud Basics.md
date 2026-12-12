@@ -35,11 +35,14 @@
 [![YouTube Video](https://img.shields.io/badge/YouTube-Video-brightgreen)](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
 
 ```mermaid
-flowchart LR
+flowchart TB
     classDef box fill:#ffffff,stroke:#333333,stroke-width:1.5px,rx:12px,ry:12px,color:#000000,font-weight:bold
     linkStyle default stroke:#e05a36,stroke-width:2px
 
-    DSP["Data Science<br>Project"]:::box --> RG["Requirements<br>Gathering"]:::box
+    subgraph TOP [" "]
+        direction LR
+        DSP["Data Science<br>Project"]:::box --> RG["Requirements<br>Gathering"]:::box
+    end
 
     subgraph BOTTOM [" "]
         direction LR
@@ -47,9 +50,11 @@ flowchart LR
         BA["Business<br>Analyst"]:::box
     end
 
+    DSP ~~~ DE
     DE --> RG
     BA --> RG
 
+    style TOP fill:transparent,stroke:none
     style BOTTOM fill:transparent,stroke:none
 ```
 
