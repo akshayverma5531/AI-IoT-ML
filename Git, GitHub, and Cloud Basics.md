@@ -34,29 +34,7 @@
 **Ex.** When you finish writing new code or fixing a bug on your own separate branch (or your own copy of a project), you open a pull request. Essentially, you are saying: "Here are the changes I made—please review them and 'pull' them into the official codebase."
 [![YouTube Video](https://img.shields.io/badge/YouTube-Video-brightgreen)](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
 
-```mermaid
-flowchart TB
-    classDef box fill:#ffffff,stroke:#333333,stroke-width:1.5px,rx:12px,ry:12px,color:#000000,font-weight:bold
-    linkStyle default stroke:#e05a36,stroke-width:2px
 
-    subgraph TOP [" "]
-        direction LR
-        DSP["Data Science<br>Project"]:::box --> RG["Requirements<br>Gathering"]:::box
-    end
-
-    subgraph BOTTOM [" "]
-        direction LR
-        DE["Domain<br>Expertise/Pro<br>duct Owner"]:::box
-        BA["Business<br>Analyst"]:::box
-    end
-
-    DSP ~~~ DE
-    DE --> RG
-    BA --> RG
-
-    style TOP fill:transparent,stroke:none
-    style BOTTOM fill:transparent,stroke:none
-```
 
 ## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
