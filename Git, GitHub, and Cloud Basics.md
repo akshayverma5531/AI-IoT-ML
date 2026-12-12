@@ -40,7 +40,7 @@
     subgraph Vertical [" "]
         direction TB
         B --> C["Box 3"]
-
+    end
 ```
 
 ## 4.1 How Pull request works
