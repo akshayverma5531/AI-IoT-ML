@@ -35,12 +35,15 @@
 [![YouTube Video](https://img.shields.io/badge/YouTube-Video-brightgreen)](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
 
 ```mermaid
+
     A["Box 1"] --> B["Box 2"]
 
     subgraph Vertical [" "]
         direction TB
         B --> C["Box 3"]
     end
+
+  
 ```
 
 ## 4.1 How Pull request works
