@@ -35,11 +35,54 @@
 [![YouTube Video](https://img.shields.io/badge/YouTube-Video-brightgreen)](https://youtu.be/y_2Ex10VbSU?si=eJH1h_USduuZhOEj)
 
 ```mermaid
-flowchart LR
-    DSP("clone/copy into<br/>PC") --> RG("go inside cloned repo") --> RG("download latest code from github of main branch")
-    DE("git clone github URL") --> DSP
-    BA("cd AI-IoT-ML") --> RG
-```
+graph TD
+    %% Styling Definitions
+    classDef default fill:#ffffff,stroke:#000000,stroke-width:1px,rx:10px,ry:10px,color:#000000,font-weight:bold,font-family:'Segoe UI',Arial,sans-serif;
+    classDef discussion fill:#990055,stroke:#990055,stroke-width:1px,rx:10px,ry:10px,color:#ffffff,font-weight:bold;
+    classDef database fill:#ffffff,stroke:#70B5F5,stroke-width:1px,rx:0px,ry:0px,color:#000000,font-weight:bold;
+    classDef cloud fill:#ffffff,stroke:#000000,stroke-width:1px,color:#000000,font-weight:bold;
+
+    %% Link styles (orange/coral arrows)
+    linkStyle default stroke:#E05A36,stroke-width:2px;
+
+    %% Nodes Layout
+    subgraph TopRow [" "]
+        direction LR
+        DSP["Data Science Project"] --> RG["Requirements Gathering"]
+        RG --> DADS["Data Analyst/<br>Data Scientist"]
+    end
+
+    subgraph Inputs [" "]
+        direction BT
+        DE1["Domain Expertise/<br>Product Owner"] --> RG
+        BA["Business Analyst"] --> RG
+    end
+
+    subgraph FlowRight [" "]
+        direction TB
+        DISC["Discussion"]
+        DE2["Domain Expertise/<br>Product Owner"]
+        
+        DB["<div style='text-align:center;'><span style='font-size:24px; color:#1F88E5;'>🗄️📊</span><br>Database / Data</div>"]
+        CLOUD(["Cloud or<br>3rd party<br>API'S/IOT"])
+        BDE["Big Data<br>Engineering"]
+
+        DISC --> DB
+        DISC --> CLOUD
+        DB --> BDE
+        CLOUD --> BDE
+    end
+
+    %% Class Assignments
+    class DSP,RG,DADS,DE1,BA,DE2,BDE default;
+    class DISC discussion;
+    class DB database;
+    class CLOUD cloud;
+
+    %% Remove subgraph borders/backgrounds for clean layout
+    style TopRow fill:none,stroke:none;
+    style Inputs fill:none,stroke:none;
+    style FlowRight fill:none,stroke:none;
 ## 4.1 How Pull request works
 1. **Create a branch (or fork)**: You make a safe copy of the project so you do not break the live, working version.
 2. **Make and push changes**: You edit the files on your computer, commit your snapshots, and push them up to GitHub.
