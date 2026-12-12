@@ -14,4 +14,5 @@
 7. 
 
 # Pull Request (PR) Creation, merging into main branch after approval:-
-1. open CMD -> mkdir D:\AI-IoT-ML -> cd AI-IoT-ML -> git clone **copy URL link from github** -> cd AI-IoT-ML (repository (**repo**) name) -> git pull origin main (download latest code from github) -> git checkout -b **new branch name (eg login)** (to make new feature branch) -> enter -> notepad login.html (create new login.html file in new-branch) - >Enter -> git add . -> git commit -m "login  file updated" -> enter
+1. open CMD -> mkdir D:\AI-IoT-ML -> cd AI-IoT-ML -> git clone **copy URL link from github** -> cd AI-IoT-ML (repository (**repo**) name) -> git pull origin main (download latest code from github) -> git checkout -b **new branch name (eg login)** (to make new feature branch) -> enter -> notepad login.html (create new login.html file in new-branch) - >Enter -> git add .   (changes finalized) -> git commit -m "login file updated"  (save the file and print message login file updated)-> enter  -> git push origin **new branch name** (eg **login**) (to upload new branch in github site)-> enter
+2.  
