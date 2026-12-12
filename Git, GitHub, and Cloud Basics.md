@@ -38,9 +38,7 @@
 flowchart LR
     A["Box 1"] --> B["Box 2"]
 
-    subgraph Vertical [" "]
-        direction TB
-        B --> C["Box 3"]
+        A --> C["Box 3"]
     end
 
     style Vertical fill:transparent,stroke:none
