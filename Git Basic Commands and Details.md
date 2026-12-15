@@ -22,7 +22,7 @@
 3. Now you can copy created PR link in your team to review/approval/comment/changes. (go to pull requests section -> copy google search bar add. to send)
    
 4. **merge pull request** (in green quote) if its content is ok/approved/reviewed/changed then merge into main branch.
-## Direct updatioon/changes into main branchfile:-
+## Direct updatioon/changes into main branch file:-
   git clone **copy URL link from github** -> cd AI-IoT-ML (repository (**repo**) name) -> git pull    origin main (download latest code from github) -> notepad filename.md (open existed file where changes req.) - >Enter -> git add .   (changes finalized) -> git commit -m "file updated"  (save the file and print the message file updated)-> enter  -> git push origin main -> enter
 
 
