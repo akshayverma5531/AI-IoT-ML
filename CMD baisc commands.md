@@ -5,7 +5,7 @@
 
 4. To **make directory/folder** ->    mkdir D:\foldername (if space in folder name then -> mkdir D:\"My Folder") -> enter
 
-5. To open cmd directly inside folder -> go inside your folder -> type cmd in this folder address bar -> enter
+5. To open cmd directly inside folder -> go inside your folder -> type cmd in Breadcrumb bar/Location bar/Path bar/address bar -> enter
 
 6. To **get out** from folder ->      cd ..   (To move up two folder -> cd ..\..)  -> Enter
 
