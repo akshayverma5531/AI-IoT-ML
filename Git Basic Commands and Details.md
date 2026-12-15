@@ -1,9 +1,11 @@
 1. To clone/copy repo/folder into your pc -> git clone **copy URL link from github**
 2. To download main branch to your pc - > git pull origin main
-3. To create new branch inside your main branch -> git checkout -b new-branch
-4. To create new file in this new branch - > notepad login.html
-5. To stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit - > git add .
-6. To save file into github -> git commit -m "login file updated" -> enter
+3. To create new branch inside your main branch -> git checkout -b **new branch name**
+4. To go back to your main branch - > git checkout main or git switch main -> enter
+5. To check you are in which branch  - > git status
+6. To create new file in this new branch - > notepad login.html
+7. To stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit - > git add .
+8. To save file into github -> git commit -m "login file updated" -> enter
 
    **Breakdown of the Command:**
 
@@ -11,7 +13,7 @@
 
     **.** - (dot) represents your current folder and everything nested inside it (excluding anything listed in .gitignore).
 
-7. 
+9. 
 
 # Pull Request (PR) Creation, merging into main branch after approval:-
 1. **cloning and new branch creation:-**
