@@ -19,6 +19,6 @@
    
 2. **PR creation:-** open github.com site and login -> open your repo where your new branch added (AI-IoT-ML) -> you will see **compare and pull request** in green quote -> enter - > add title & description if required - > create pull request (PR) (in green quote) - > enter
    
-3. Now you can copy created PR link in your team to review/approval/comment.
+3. Now you can copy created PR link in your team to review/approval/comment/changes. (go to pull requests section -> copy google search bar add. to send)
    
-4. **merge pull request** (in green quote) if its content is ok/approved/reviewed then merge into main branch.
+4. **merge pull request** (in green quote) if its content is ok/approved/reviewed/changed then merge into main branch.
