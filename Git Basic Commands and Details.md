@@ -2,10 +2,10 @@
 2. To download main branch to your pc - > git pull origin main
 3. To create new branch inside your main branch -> git checkout -b **new branch name**
 4. To go back to your main branch - > git checkout main or git switch main -> enter
-5. To check you are in which branch  - > git status
+5. To check branch/tracked/untracked file  - > git status
 6. To create new file in this new branch - > notepad login.html
-7. To stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit - > git add .
-8. To save file into github -> git commit -m "login file updated" -> enter
+7. To stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit - > **git add .**  (for single file - > **git add** first.txt)
+8. To save file into github -> **git commit** -m "login file updated" -> enter
 
    **Breakdown of the Command:**
 
@@ -13,7 +13,11 @@
 
     **.** - (dot) represents your current folder and everything nested inside it (excluding anything listed in .gitignore).
 
-9. 
+9. To make a folder/directory as repository(project container that tracks version history and collaboration features.) -> **git inti**
+
+10. To create a new .txt file -> **touch** first.txt  (it is a untracked file)
+
+11. To remove a tracked file -> git rm --cached filename.txt (o untrack an entire folder, add -r: git rm -r --cached foldername/ )
 
 ## Pull Request (PR) Creation, merging into main branch after approval:-
 1. **cloning and new branch creation:-**
