@@ -2,7 +2,7 @@
 2. To download main branch to your pc - > git pull origin main
 3. To create new branch inside your main branch -> git checkout -b **new branch name**
 4. To go back to your main branch - > git checkout main or git switch main -> enter
-5. To check branch/tracked/untracked file  - > git status
+5. To check branch/tracked/untracked/not staged/committed/staged  file  - > git status
 6. To create & open new file in this new branch - > notepad login.html
 7. To stages all new, modified, and deleted files in your current directory and its subdirectories so they are ready to be saved in your next git commit - > **git add .**  (for single file - > **git add** first.txt)
 8. To save file into github -> **git commit** -m "login file updated" -> enter
