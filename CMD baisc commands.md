@@ -12,3 +12,6 @@
 7. Jump To your user **Home directory** ->   cd ~    ( To **current drive** ->  cd \ )   -> Enter
 
 8. To make cmd screen clear -> cls
+
+9. To list files inside your repo/folder - > dir /b
+
