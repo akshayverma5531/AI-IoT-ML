@@ -31,6 +31,14 @@
 ## Direct updatioon/changes into main branch file:-
   git clone **copy URL link from github** -> cd AI-IoT-ML (repository (**repo**) name) -> git pull    origin main (download latest code from github) -> notepad filename.md (open existed file where changes req.) - >Enter -> git add .   (changes finalized) -> git commit -m "file updated"  (save the file and print the message file updated)-> enter  -> git push origin main -> enter
 
+  ## Push/Pull flow:- Main branch and feature branch merging flow
+  1. **Cloning and New Branch Creation:-** cd Dev1Project (create at folder of Dev1Project)-> git clone URL -> cd Learning-Git -> git checkout -b feature-login -> touch login.html -> git add . -> git commit -, "added login file" -> git push origin feature-login (upload new branch to github)
+  
+  2. **Merging new branch in main branch:-** git checkout main -> git merge feature-login -> git push (merging new branch in main branch) 
+  
+  3. cd Dev2Project (create a folder of Dev2Project) -> git pull origin main -> 
+  
+
 
 
 
