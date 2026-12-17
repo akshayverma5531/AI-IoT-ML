@@ -35,8 +35,9 @@
   1. **Cloning and New Branch Creation:-** cd Dev1Project (create at folder of Dev1Project)-> git clone URL -> cd Learning-Git -> git checkout -b feature-login -> touch login.html -> git add . -> git commit -, "added login file" -> git push origin feature-login (upload new branch to github)
   
   2. **Merging new branch in main branch:-** git checkout main -> git merge feature-login -> git push (merging new branch in main branch) 
-  
-  3. cd Dev2Project (create a folder of Dev2Project) -> git pull origin main -> 
+
+  * ![Push/Pull flow](feature_branch_flow.png)
+
   
 
 
