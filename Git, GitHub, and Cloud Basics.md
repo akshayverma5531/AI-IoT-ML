@@ -71,7 +71,7 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 
 | Image 1 | Image 2 |
 | :---: | :---: |
-| <img src="path/to/image1.png" width="300" height="200"> | <img src="path/to/image2.png" width="300" height="200"> |
+| <img src="path/to/a1.png" width="300" height="200"> | <img src="path/to/a.png" width="300" height="200"> |
 | *Caption for Image 1* | *Caption for Image 2* |
 
 
