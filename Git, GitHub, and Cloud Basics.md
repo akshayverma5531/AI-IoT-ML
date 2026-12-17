@@ -68,15 +68,16 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 | **If your laptop breaks** | Files may be lost forever | Files stay safe and backed up online |
 
 ## Git merge and Rebase  
-
+**Merge**:- History preserve but extra commit added (cons)
+**Rebase**:- Streamed line history, no extra commit added (pors)
 | Image 1 | Image 2 |
 | :---: | :---: |
-| <img src="a1.png" width="300" height="200"> | <img src="a.png" width="300" height="200"> |
-| *Caption for Image 1* | *Caption for Image 2* |
-| <img src="b.png" width="300" height="200"> | <img src="c.png" width="300" height="200"> |
-| *Caption for Image 1* | *Caption for Image 2* |
-| <img src="d.png" width="300" height="200"> | <img src="e.png" width="300" height="200"> |
-| *Caption for Image 1* | *Caption for Image 2* |
-| <img src="f.png" width="300" height="200"> | 
-| *Caption for Image 1* | 
+| <img src="a1.png" width="400" height="250"> | <img src="a.png" width="400" height="250"> |
+| *Merge vs Rebase* | *1. Changes from main to feature branch* |
+| <img src="b.png" width="400" height="250"> | <img src="c.png" width="400" height="250"> |
+| *1.1 If merge used* | *1.2 If rebase used* |
+| <img src="d.png" width="400" height="250"> | <img src="e.png" width="400" height="250"> |
+| *2. Changes from feature to main branch* | *2.1 If merge used* |
+| <img src="f.png" width="400" height="250"> | 
+| *2.2 If Rebase used* | 
 
