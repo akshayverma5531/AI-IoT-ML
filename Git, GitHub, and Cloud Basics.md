@@ -49,7 +49,7 @@
 3. **Powers open-source contributions**: Even if you do not have permission to edit someone else's repository directly, you can copy it (fork it), make improvements, and submit a pull request for them to accept.
 
 ## Push/Pull flow of Git & GitHub
-* ![Lecture 01: Introduction to WSN](Phto.jfif)
+* ![Push/Pull flow](push_pull_flow.png)
 
 # 5. Cloud
 **"The cloud" simply means storing and accessing data, files, and programs over the internet instead of on your computer's local hard drive.**
