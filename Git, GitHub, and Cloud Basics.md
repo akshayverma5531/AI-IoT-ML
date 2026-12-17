@@ -67,16 +67,11 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 | **Examples** | Files on your Desktop, local Git folders | GitHub, Google Drive, iCloud, Netflix, Gmail |
 | **If your laptop breaks** | Files may be lost forever | Files stay safe and backed up online |
 
-  
-## 2. Core Equations
-Inline math uses single dollar signs, such as $E_{tx}(k, d)$. Block equations use double dollar signs:
+## Git merge and Rebase  
 
-$$E_{tx}(k, d) = E_{elec} \cdot k + \epsilon_{amp} \cdot k \cdot d^2$$
+| Image 1 | Image 2 |
+| :---: | :---: |
+| <img src="path/to/image1.png" width="300" height="200"> | <img src="path/to/image2.png" width="300" height="200"> |
+| *Caption for Image 1* | *Caption for Image 2* |
 
-
-## 4. Diagram
-![WSN Architecture](hello.jfif)
-## Course Index
-* ![Lecture 01: Introduction to WSN](Phto.jfif)
-* [Lecture 02: Cluster Routing](unit-1-fundamentals/lecture-02-routing.md)
 
