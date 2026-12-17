@@ -73,5 +73,10 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 | :---: | :---: |
 | <img src="a1.png" width="300" height="200"> | <img src="a.png" width="300" height="200"> |
 | *Caption for Image 1* | *Caption for Image 2* |
-
+| <img src="b.png" width="300" height="200"> | <img src="c.png" width="300" height="200"> |
+| *Caption for Image 1* | *Caption for Image 2* |
+| <img src="d.png" width="300" height="200"> | <img src="e.png" width="300" height="200"> |
+| *Caption for Image 1* | *Caption for Image 2* |
+| <img src="f.png" width="300" height="200"> | 
+| *Caption for Image 1* | 
 
