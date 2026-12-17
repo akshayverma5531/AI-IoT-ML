@@ -69,6 +69,7 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 
 ## Git merge and Rebase  
 **Merge**:- History preserve but extra commit added (cons)
+
 **Rebase**:- Streamed line history, no extra commit added (pors)
 | Image 1 | Image 2 |
 | :---: | :---: |
