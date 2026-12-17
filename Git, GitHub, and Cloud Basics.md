@@ -48,8 +48,8 @@
 2. **Makes teamwork organized**: Everyone can see who changed what, discuss ideas right next to the specific lines of code, and keep a clear record of decisions.
 3. **Powers open-source contributions**: Even if you do not have permission to edit someone else's repository directly, you can copy it (fork it), make improvements, and submit a pull request for them to accept.
 
-## Push/Pull flow of Git & GitHub
-**Flow:-** Developer 1 cloned repo from Github then he creates new branch and add his new file in this new branch then he push it to Github. Further, Developer 2 pull it (**it includes Developer 1 new branch and file**) add his new branch and new file in his new branch and then push it to Github.
+## Push/Pull flow of Git & GitHub: New feature branch creation and merging 
+**Flow:-** Developer 1 cloned repo from Github then he creates new branch and add his new file in this new branch then he push it to Github. Further, Developer 2 pull it (**it includes Developer 1 new branch and file**) add his new branch and new file and then push it to Github or vice-versa.
 
 * ![Push/Pull flow](push_pull_flow.png)
 
