@@ -71,16 +71,17 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 **Merge**:- History preserve but extra commit added (cons)
 
 
-**Rebase**:- Streamed line history, no extra commit added (pors)
+**Rebase**:- Streamed line history, no extra commit added (pros)
 
 | Image 1 | Image 2 |
-| :---: | :---: |
-| <img src="Figures/a1.png" width="400" height="250"> | <img src="a.png" width="400" height="250"> |
+| :--- | :--- |
+| <img src="../Figures/a1.png" width="400" height="250"> | <img src="../Figures/a.png" width="400" height="250"> |
 | *Merge vs Rebase* | *1. Changes from main to feature branch* |
-| <img src="b.png" width="400" height="250"> | <img src="c.png" width="400" height="250"> |
+| <img src="../Figures/b.png" width="400" height="250"> | <img src="../Figures/c.png" width="400" height="250"> |
 | *1.1 If merge used* | *1.2 If rebase used* |
-| <img src="d.png" width="400" height="250"> | <img src="e.png" width="400" height="250"> |
+| <img src="../Figures/d.png" width="400" height="250"> | <img src="../Figures/e.png" width="400" height="250"> |
 | *2. Changes from feature to main branch* | *2.1 If merge used* |
-| <img src="f.png" width="400" height="250"> | 
-| *2.2 If Rebase used* | 
+| <img src="../Figures/f.png" width="400" height="250"> | |
+| *2.2 If Rebase used* | |
+
 
