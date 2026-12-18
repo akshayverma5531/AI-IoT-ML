@@ -75,7 +75,7 @@ When something is "in the cloud," it actually lives on massive, powerful compute
 
 | Image 1 | Image 2 |
 | :---: | :---: |
-| <img src="a1.png" width="400" height="250"> | <img src="a.png" width="400" height="250"> |
+| <img src="Figures/a1.png" width="400" height="250"> | <img src="a.png" width="400" height="250"> |
 | *Merge vs Rebase* | *1. Changes from main to feature branch* |
 | <img src="b.png" width="400" height="250"> | <img src="c.png" width="400" height="250"> |
 | *1.1 If merge used* | *1.2 If rebase used* |
