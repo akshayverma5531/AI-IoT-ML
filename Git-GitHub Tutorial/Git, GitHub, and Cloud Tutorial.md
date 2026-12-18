@@ -51,7 +51,7 @@
 ## Push/Pull flow of Git & GitHub: New feature branch creation and merging 
 **Flow:-** Developer 1 cloned repo from Github then he creates new branch and add his new file in this new branch then he push it to Github. Further, Developer 2 pull it (**it includes Developer 1 new branch and file**) add his new branch and new file and then push it to Github or vice-versa.
 
-* ![Push/Pull flow](../Figures/push_pull_flow.png)
+ ![Push/Pull flow](../Figures/push_pull_flow.png)
 
 # 5. Cloud
 **"The cloud" simply means storing and accessing data, files, and programs over the internet instead of on your computer's local hard drive.**
