@@ -36,7 +36,7 @@
   
   2. **Merging new branch in main branch:-** git checkout main -> git merge feature-login -> git push (merging new branch in main branch in Github **if required**) 
 
-  * ![Push/Pull flow](Figures/feature_branch_flow.png)
+  * ![Push/Pull flow](Figures /feature_branch_flow.png)
 
   
 
