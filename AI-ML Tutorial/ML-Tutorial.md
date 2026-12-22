@@ -17,3 +17,10 @@ It is **Sub-set of AI**. It provides statistics tools (mathematical models) to a
 ### DL (Deep Learning):-
 It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Multi-layered Neural-Network** has been created to train machines/applications whatever we want to train/create. Using DL, we are able to solve complex to complex cases.
 
+### ML & DL classifications:
+1. Supervised Learning (SL)
+Note: whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features. 
+3. Un-Supervised Learning
+
+### Regression Problem:- 
+When i have continious variable then it becomes a regression problem.
