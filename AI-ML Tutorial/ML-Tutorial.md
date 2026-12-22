@@ -24,7 +24,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 ```mermaid
 flowchart TD
-    A[Machine Learning] --> B[Action Path A]
+    A[Machine Learning] --> B[Action Path A <br/>Second Line Text]
     A --> C[Action Path A]
 ```
 
