@@ -23,7 +23,7 @@ Note: whenever we are trying to solve any problem in a case of SL in ML. There w
     #### Regression Problem:- 
 When o/p is a continuous random variable then it becomes a regression problem.
 
-    #### Classification Problem:-
+#### Classification Problem:-
     a. When **o/p have fixed no. of categories**
     b. Eg. T/F (True/False) or P/F (Pass/Fail) then it comes a **Binary-classification problem**. If more than two o/p classifications then it will be **multi-classification problem**
 
