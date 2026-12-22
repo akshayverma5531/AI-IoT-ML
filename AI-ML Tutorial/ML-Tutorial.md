@@ -18,12 +18,14 @@ It is **Sub-set of AI**. It provides statistics tools (mathematical models) to a
 It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Multi-layered Neural-Network** has been created to train machines/applications whatever we want to train/create. Using DL, we are able to solve complex to complex cases.
 
 ### ML & DL classifications:
-1. Supervised Learning (SL)
+1. **Supervised Machine Learning (SML)**
 Note: whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features. 
-3. Un-Supervised Learning
-
-### Regression Problem:- 
+    #### Regression Problem:- 
 When o/p is a continuous random variable then it becomes a regression problem.
 
-### Classification Problem:-
-When **o/p have fixed no. of categories** eg. T/F (True/False) or P/F (Pass/Fail) then it comes a **Binary classification problem**.
+    #### Classification Problem:-
+    a. When **o/p have fixed no. of categories**
+    b. Eg. T/F (True/False) or P/F (Pass/Fail) then it comes a **Binary-classification problem**. If more than two o/p classifications then it will be **multi-classification problem**
+
+2. **Un-Supervised Machine Learning (UML)**
+   
