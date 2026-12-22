@@ -24,7 +24,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 ```mermaid
 flowchart TD
-    A[Machine Learning] --> B[Supervised ML <br/> 
+    A[**Machine Learning**] --> B[**Supervised ML** <br/> 
     1. Linear Regression <br/>
     2. Rigdge & Lasso<br/>
     3. logestic Regression<br/>
@@ -37,7 +37,7 @@ flowchart TD
     10. SVM<br/>
     11. KNN    
     ]
-    A --> C[Un-Supervised ML <br/>
+    A --> C[**Un-Supervised ML** <br/>
     1. K-Means <br/>
     2. DB-Scan <br/>
     3. Hierarchial Clustering <br/>
