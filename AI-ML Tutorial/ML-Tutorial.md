@@ -10,5 +10,6 @@ Artificial Intelligence (AI) is the **field of computer science** that **builds 
     Eg: a. **Netflix** -> your Action of watching videos-> Auto Recommendation by its inbulit AI-module
         b. Amazon -> I-phone -> recommendation
         c. Self driving car
-  
+
+### ML:- Sub-set of AI. It provides statistics tools (mathematical models) to analyze, visualize, prediction, and forcasting of data
 
