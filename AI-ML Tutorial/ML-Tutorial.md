@@ -23,4 +23,4 @@ Note: whenever we are trying to solve any problem in a case of SL in ML. There w
 3. Un-Supervised Learning
 
 ### Regression Problem:- 
-When i have continious variable then it becomes a regression problem.
+When o/p is a continuous random variable then it becomes a regression problem.
