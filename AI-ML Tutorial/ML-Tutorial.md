@@ -4,3 +4,5 @@
 3. Linear Regression (Maths & Geometric Intution)
 4. $$R^2$$ and Adjusted $$R^2$$
 5. Ridge and Lasso Regression
+### AI Definition:- 
+Artificial Intelligence (AI) is the **field of computer science** that **builds machines and software** capable of performing tasks that normally **require human intelligence**—such as **learning from data**, **understanding language**, **recognizing image**s, **solving problems**, and **making decisions**. 
