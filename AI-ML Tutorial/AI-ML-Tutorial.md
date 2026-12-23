@@ -22,11 +22,17 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 ## ML & DL classifications:
 
+| Supervised ML | Un-Supervised ML |
+| :--- | :--- |
+| 1. Linear Regression <br/> 2. Rigdge & Lasso | 1. K-Means |
+| Row 2, Item 1 | Row 2, Item 2 |
+| Row 3, Item 1 | Row 3, Item 2 |
+
 ```mermaid
 flowchart TD
     A[**Machine Learning**] --> B[**Supervised ML** <br/> 
-    1. Linear Regression <br/>
-    2. Rigdge & Lasso<br/>
+     <br/>
+    <br/>
     3. logestic Regression<br/>
     4. Decision Tree<br/>
     5. AdaBoost<br/>
@@ -38,7 +44,7 @@ flowchart TD
     11. KNN    
     ]
     A --> C[**Un-Supervised ML** <br/>
-    1. K-Means <br/>
+     <br/>
     2. DB-Scan <br/>
     3. Hierarchial Clustering <br/>
     4. K-Nearest Neighbor clustering <br/>
