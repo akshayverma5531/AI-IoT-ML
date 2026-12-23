@@ -24,35 +24,22 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 | Supervised ML | Un-Supervised ML |
 | :--- | :--- |
-| 1. Linear Regression <br/> 2. Rigdge & Lasso | 1. K-Means |
-| Row 2, Item 1 | Row 2, Item 2 |
-| Row 3, Item 1 | Row 3, Item 2 |
-
-```mermaid
-flowchart TD
-    A[**Machine Learning**] --> B[**Supervised ML** <br/> 
-     <br/>
-    <br/>
-    3. logestic Regression<br/>
-    4. Decision Tree<br/>
-    5. AdaBoost<br/>
-    6. Random Forest<br/>
-    7. Gradent Boosting<br/>
-    8. XgBoost<br/>
-    9. Naive Baye's<br/>
-    10. SVM<br/>
-    11. KNN    
-    ]
-    A --> C[**Un-Supervised ML** <br/>
-     <br/>
-    2. DB-Scan <br/>
-    3. Hierarchial Clustering <br/>
-    4. K-Nearest Neighbor clustering <br/>
-    5. PCA <br/>
-    6. LDA <br/>
-    ]
-```
-
+| 1. Linear Regression <br/> 
+2. Rigdge & Lasso <br/>
+3. logestic Regression<br/>
+4. Decision Tree<br/>
+5. AdaBoost<br/>
+6. Random Forest<br/>
+7. Gradent Boosting<br/>
+8. XgBoost<br/>
+9. Naive Baye's<br/>
+10. SVM<br/> 
+11. KNN                | 1. K-Means <br/> 
+  2. DB-Scan <br/>
+  3. Hierarchial Clustering <br/>
+  4. K-Nearest Neighbor clustering <br/>
+  5. PCA <br/>
+  6. LDA <br/>         |
 
 1. **Supervised Machine Learning (SML)**
 Note: whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
