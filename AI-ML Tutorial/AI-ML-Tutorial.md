@@ -19,6 +19,30 @@ It is **Sub-set of AI**. It provides statistics tools (mathematical models) to a
 It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Multi-layered Neural-Network** has been created to train machines/applications whatever we want to train/create. Using DL, we are able to solve complex to complex cases.
 
 ## ML & DL classifications:
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Main Column Header</th>
+      <th rowspan="2" align="left">Regular Column</th>
+    </tr>
+    <tr>
+      <th align="left">Sub-Column 1</th>
+      <th align="left">Sub-Column 2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Row 1, Sub 1</td>
+      <td>Row 1, Sub 2</td>
+      <td>Row 1, Value</td>
+    </tr>
+    <tr>
+      <td>Row 2, Sub 1</td>
+      <td>Row 2, Sub 2</td>
+      <td>Row 2, Value</td>
+    </tr>
+  </tbody>
+</table>
 
 | Supervised ML | Un-Supervised ML |
 | Regression | Classification | Clustering | Dimensionality Reduction |
