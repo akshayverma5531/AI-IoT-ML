@@ -54,6 +54,18 @@ Note: whenever we are trying to solve any problem in a case of SL in ML. There w
 ### A. Regression Problem:- 
 When **o/p is a continuous random variable** then it becomes a regression problem.
 
+| Image 1 | Image 2 |
+| :--- | :--- |
+| <img src="../Figures/a1.png" width="400" height="250"> | <img src="../Figures/a.png" width="400" height="250"> |
+| *Merge vs Rebase* | *1. Changes from main to feature branch* |
+| <img src="../Figures/b.png" width="400" height="250"> | <img src="../Figures/c.png" width="400" height="250"> |
+| *1.1 If merge used* | *1.2 If rebase used* |
+| <img src="../Figures/d.png" width="400" height="250"> | <img src="../Figures/e.png" width="400" height="250"> |
+| *2. Changes from feature to main branch* | *2.1 If merge used* |
+| <img src="../Figures/f.png" width="400" height="250"> | |
+| *2.2 If Rebase used* | |
+
+
 ### B. Classification Problem:-
 
 When **o/p have fixed no. of categories**. It can be a **Binary-classification problem ** (two o/p as T/F or P/F) or **multi-classification problem** more than two o/p.
