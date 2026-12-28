@@ -2,7 +2,7 @@
 1. Introduction to ML (AI Vs ML Vs DL Vs DS)
 2. Supervised ML and Un-Supervised ML
 4. $$R^2$$ and Adjusted $$R^2$$
-   
+
 ## AI (Artificial Intelligence) Definition:- 
 Artificial Intelligence (AI) is the **field of computer science** that **builds machines and software** capable of performing tasks that normally **require human intelligence**—such as **learning from data**, **understanding language**, **recognizing image**s, **solving problems**, and **making decisions**. 
 1. AI application is able to do its own task without any human intervention.
@@ -17,6 +17,11 @@ It is **Sub-set of AI**. It provides statistics tools (mathematical models) to a
 
 ## DL (Deep Learning):-
 It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Multi-layered Neural-Network** has been created to train machines/applications whatever we want to train/create. Using DL, we are able to solve complex to complex cases.
+
+| Image 1 | Image 2 |
+| :--- | :--- |
+| <img src="../Figures/a1.png" width="400" height="250"> | <img src="../Figures/a.png" width="400" height="250"> |
+| *Merge vs Rebase* | *1. Changes from main to feature branch* |
 
 ## ML & DL classifications:
 <table>
