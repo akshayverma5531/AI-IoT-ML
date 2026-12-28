@@ -18,10 +18,10 @@ It is **Sub-set of AI**. It provides statistics tools (mathematical models) to a
 ## DL (Deep Learning):-
 It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Multi-layered Neural-Network** has been created to train machines/applications whatever we want to train/create. Using DL, we are able to solve complex to complex cases.
 
-| Image 1 | Image 2 |
-| :--- | :--- |
-| <img src="../Figures/a1.png" width="400" height="250"> | <img src="../Figures/a.png" width="400" height="250"> |
-| *Merge vs Rebase* | *1. Changes from main to feature branch* |
+| Image 1 | 
+| :--- |
+| <img src="../AI-ML-Figures/AI_ML_DL.png" width="500" height="350"> |
+| *AI Vs ML Vs DL* | 
 
 ## ML & DL classifications:
 <table>
