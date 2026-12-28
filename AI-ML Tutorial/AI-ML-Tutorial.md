@@ -31,6 +31,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       <th align="left">Classification</th>
       <th align="left">Clustering</th>
       <th align="left"> Dimensionality Reduction </th>
+       <th align="left"> </th>
     </tr>   
   </thead>
   <tbody>
@@ -55,6 +56,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       5. PCA <br/> 
       6. LDA <br/>      
       </td>
+       <td>   </td>
     </tr>
   </tbody>
 </table>
