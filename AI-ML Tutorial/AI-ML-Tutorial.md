@@ -24,6 +24,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
     <tr>
       <th colspan="2" align="center">Supervised ML</th>
       <th colspan="2" align="center">Un-Supervised ML</th>
+       <th colspan="2" align="center">Reinforcement</th>
     </tr>
     <tr>
       <th align="left">Regression</th>
