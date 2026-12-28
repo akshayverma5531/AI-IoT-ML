@@ -29,12 +29,23 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       <th align="left">Regression</th>
       <th align="left">Classification</th>
       <th align="left">Clustering</th>
-      <th align="left"> helo</th>
+      <th align="left"> Dimensionality Reduction </th>
     </tr>   
   </thead>
   <tbody>
     <tr>
-      <td>Row 1, Sub 1</td>
+      <td> 1. Linear Regression (Maths & Geometric Intution)
+      2. Rigdge & Lasso
+      3. logestic Regression 
+      4. Decision Tree
+      5. AdaBoost
+      6. Random Forest
+      7. Gradent Boosting  
+      8. XgBoost
+      9. Naive Baye's
+      10. SVM
+      11. KNN  
+      </td>
       <td>Row 1, Sub 2</td>
       <td>Row 1, Value</td>
     </tr>
