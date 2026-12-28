@@ -20,7 +20,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 | Image 1 | 
 | :--- |
-| <img src="../AI-ML-Figures/AI_ML_DL_DS.png" width="500" height="350"> |
+| <img src="../AI-ML-Figures /AI_ML_DL_DS.png" width="500" height="350"> |
 | *AI Vs ML Vs DL* | 
 
 ## ML & DL classifications:
