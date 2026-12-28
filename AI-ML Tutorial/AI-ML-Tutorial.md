@@ -77,15 +77,17 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 | Image 1 | Image 2 |
 | :--- | :--- |
-| <img src="../Figures/a1.png" width="400" height="250"> | <img src="../Figures/a.png" width="400" height="250"> |
+| <img src="AI-ML-Figures/SML.png" width="400" height="250"> | <img src="AI-ML-Figures/Reg_eg.png" width="400" height="250"> |
 | *Merge vs Rebase* | *1. Changes from main to feature branch* |
-| <img src="../Figures/b.png" width="400" height="250"> | <img src="../Figures/c.png" width="400" height="250"> |
+| <img src="AI-ML-Figures/class.png" width="400" height="250"> | <img src="AI-ML-Figures/clustering.png" width="400" height="250"> |
 | *1.1 If merge used* | *1.2 If rebase used* |
-| <img src="../Figures/d.png" width="400" height="250"> | <img src="../Figures/e.png" width="400" height="250"> |
+| <img src="AI-ML-Figures/dim.png" width="400" height="250"> | <img src="AI-ML-Figures/linear_reg.png" width="400" height="250"> |
 | *2. Changes from feature to main branch* | *2.1 If merge used* |
-| <img src="../Figures/f.png" width="400" height="250"> | |
-| *2.2 If Rebase used* | |
-
+| <img src="AI-ML-Figures/eq_SL.png" width="400" height="250"> | <img src="AI-ML-Figures/min_solve.png" width="400" height="250"> |
+| *1.1 If merge used* | *1.2 If rebase used* |
+| <img src="AI-ML-Figures/cost_f.png" width="400" height="250"> | <img src="AI-ML-Figures/Reg_error.png" width="400" height="250"> |
+| <img src="AI-ML-Figures/J_theta.png" width="400" height="250"> | <img src="AI-ML-Figures/Gradient.png" width="400" height="250"> |
+| *1.1 If merge used* | *1.2 If rebase used* |
 
 #### B. Classification Problem:-
 
