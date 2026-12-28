@@ -46,7 +46,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       10. SVM <br/>
       11. KNN   <br/>
       </td>
-      <td>  hello </td>
+      <td>   </td>
       <td> 1. K-Means <br/>
       2. DB-Scan <br/>
       3. Hierarchial Clustering <br/> 
