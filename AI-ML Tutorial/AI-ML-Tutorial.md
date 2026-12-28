@@ -55,18 +55,8 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       6. LDA <br/>      
       </td>
     </tr>
-    <tr>
-      <td>Row 2, Sub 1</td>
-      <td>Row 2, Sub 2</td>
-      <td>Row 2, Value</td>
-    </tr>
   </tbody>
 </table>
-
-| Supervised ML | Un-Supervised ML |
-| Regression | Classification | Clustering | Dimensionality Reduction |
-| :--- | :--- | :--- | :--- |
-| 1. Linear Regression (Maths & Geometric Intution) <br/> 2. Rigdge & Lasso <br/>3. logestic Regression<br/>4. Decision Tree<br/>5. AdaBoost<br/>6. Random Forest<br/>7. Gradent Boosting<br/>8. XgBoost<br/>9. Naive Baye's<br/>10. SVM<br/> 11. KNN  | 1. K-Means <br/> 2. DB-Scan <br/> 3. Hierarchial Clustering <br/> 4. K-Nearest Neighbor clustering <br/> 5. PCA <br/> 6. LDA <br/>  | | | 
 
 1. **Supervised Machine Learning (SML)**
 Note: whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
