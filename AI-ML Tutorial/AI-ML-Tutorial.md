@@ -29,10 +29,10 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       <th align="left">Regression</th>
       <th align="left">Classification</th>
     </tr>
-      <tr>
+      
       <th align="left">Clustering</th>
       <th align="left"> helo</th>
-    </tr>
+    
   </thead>
   <tbody>
     <tr>
