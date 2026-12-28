@@ -58,7 +58,8 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
   </tbody>
 </table>
 
-1. **Supervised Machine Learning (SML)**
+1. **Supervised Machine Learning (SML)**:- **Labeled data** (inputs paired with correct answers). Predict outcomes or classify new data.
+   
 Note: whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
 
 ### A. Regression Problem:- 
@@ -80,7 +81,7 @@ When **o/p is a continuous random variable** then it becomes a regression proble
 
 When **o/p have fixed no. of categories**. It can be a **Binary-classification problem ** (two o/p as T/F or P/F) or **multi-classification problem** more than two o/p.
 
-2. **Un-Supervised Machine Learning (UML)**
+2. **Un-Supervised Machine Learning (UML)**:- **Unlabeled data** (raw inputs without answers). Discover hidden structures, groupings, or relationships.
    
 ### A. Clustering
 
