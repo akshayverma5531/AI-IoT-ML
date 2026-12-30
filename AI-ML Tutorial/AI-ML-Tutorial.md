@@ -70,19 +70,15 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 1. **Labeled data** (inputs paired with correct answers). Predict outcomes or classify new data.
 2. Whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
-
+   | <img src="AI-ML-Figures/SML.png" width="500" height="350"> |
 #### A. Regression Problem:- 
 
 1. When **o/p is a continuous random variable** then it becomes a regression problem.
 
 | Image 1 | Image 2 |
 | :--- | :--- |
-| <img src="AI-ML-Figures/SML.png" width="500" height="350"> | <img src="AI-ML-Figures/Reg_eg.png" width="500" height="350"> |
+| <img src="AI-ML-Figures/Reg_eg.png" width="500" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="500" height="350"> |
 | *Merge vs Rebase* | *1. Changes from main to feature branch* |
-| <img src="AI-ML-Figures/class.png" width="500" height="350"> | <img src="AI-ML-Figures/clustering.png" width="500" height="350"> |
-| *1.1 If merge used* | *1.2 If rebase used* |
-| <img src="AI-ML-Figures/dim.png" width="500" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="500" height="350"> |
-| *2. Changes from feature to main branch* | *2.1 If merge used* |
 | <img src="AI-ML-Figures/eq_SL.png" width="500" height="350"> | <img src="AI-ML-Figures/min_solve.png" width="500" height="350"> |
 | *1.1 If merge used* | *1.2 If rebase used* |
 | <img src="AI-ML-Figures/cost_f.png" width="500" height="350"> | <img src="AI-ML-Figures/Reg_error.png" width="500" height="350"> |
@@ -93,11 +89,14 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 #### B. Classification Problem:-
 
 1. When **o/p have fixed no. of categories**. It can be a **Binary-classification problem ** (two o/p as T/F or P/F) or **multi-classification problem** more than two o/p.
-
+   | <img src="AI-ML-Figures/class.png" width="500" height="350"> |
+   | *1. Changes from main to feature branch* |
 ### **Un-Supervised Machine Learning (UML)**:- 
 1. **Unlabeled data** (raw inputs without answers). Discover hidden structures, groupings, or relationships.
    
 #### A. Clustering
-
+   | <img src="AI-ML-Figures/clustering.png" width="500" height="350"> |
+   | *1.1 If merge used* |
 #### B. Dimensionality Reduction
-   
+   | <img src="AI-ML-Figures/dim.png" width="500" height="350"> |
+   | *1.2 If rebase used* |
