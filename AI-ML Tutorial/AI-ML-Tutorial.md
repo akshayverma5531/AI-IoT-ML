@@ -69,8 +69,10 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 1. **Labeled data** (inputs paired with correct answers). Predict outcomes or classify new data.
 2. Whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
-   
+   | Image 1 |
+   | :--- |
    | <img src="AI-ML-Figures/SML.png" width="500" height="350"> |
+   | *Supervised-ML* |
    
 #### A. Regression Problem:- 
 
@@ -79,13 +81,13 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 | Image 1 | Image 2 |
 | :--- | :--- |
 | <img src="AI-ML-Figures/Reg_eg.png" width="500" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="500" height="350"> |
-| *Merge vs Rebase* | *1. Changes from main to feature branch* |
+| *1.1 Regression* | *1.2 Linear Regression* |
 | <img src="AI-ML-Figures/eq_SL.png" width="500" height="350"> | <img src="AI-ML-Figures/min_solve.png" width="500" height="350"> |
-| *1.1 If merge used* | *1.2 If rebase used* |
+| 1.3 *$$J_theta1$$ Equation* | *1.4* |
 | <img src="AI-ML-Figures/cost_f.png" width="500" height="350"> | <img src="AI-ML-Figures/Reg_error.png" width="500" height="350"> |
-| *1.1 If merge used* | *1.2 If rebase used* |
+| *1.5 Cost-f* | *1.6 Mean Squared Error* |
 | <img src="AI-ML-Figures/J_theta.png" width="500" height="350"> | <img src="AI-ML-Figures/Gradient.png" width="500" height="350"> |
-| *1.1 If merge used* | *1.2 If rebase used* |
+| *1.7 J values* | *1.8 Gradient Descent* |
 
 #### B. Classification Problem:-
 
@@ -93,7 +95,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
    | Image 1 | 
    | :--- |
    | <img src="AI-ML-Figures/class.png" width="500" height="350"> |
-   | *1. Changes from main to feature branch* |
+   | *1. Classification* |
    
 ### **Un-Supervised Machine Learning (UML)**:- 
 1. **Unlabeled data** (raw inputs without answers). Discover hidden structures, groupings, or relationships.
@@ -102,10 +104,10 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
    | Image 1 | 
    | :--- |
    | <img src="AI-ML-Figures/clustering.png" width="500" height="350"> |
-   | *1.1 If merge used* |
+   | *1.1 Clustering* |
    
 #### B. Dimensionality Reduction
    | Image 1 | 
    | :--- |
    | <img src="AI-ML-Figures/dim.png" width="500" height="350"> |
-   | *1.2 If rebase used* |
+   | *1.2 D-reduction* |
