@@ -83,7 +83,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 | <img src="AI-ML-Figures/Reg_eg.png" width="500" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="500" height="350"> |
 | *1.1 Regression* | *1.2 Linear Regression* |
 | <img src="AI-ML-Figures/eq_SL.png" width="500" height="350"> | <img src="AI-ML-Figures/min_solve.png" width="500" height="350"> |
-| 1.3 *$$J_theta1$$ Equation* | *1.4* |
+| 1.3 $\theta_1$ Equation* | *1.4* |
 | <img src="AI-ML-Figures/cost_f.png" width="500" height="350"> | <img src="AI-ML-Figures/Reg_error.png" width="500" height="350"> |
 | *1.5 Cost-f* | *1.6 Mean Squared Error* |
 | <img src="AI-ML-Figures/J_theta.png" width="500" height="350"> | <img src="AI-ML-Figures/Gradient.png" width="500" height="350"> |
