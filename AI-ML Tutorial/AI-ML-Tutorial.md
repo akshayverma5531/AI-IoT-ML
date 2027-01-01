@@ -58,10 +58,9 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
       2. DB-Scan <br/>
       3. Hierarchial Clustering <br/> 
       4. K-Nearest Neighbor clustering <br/> 
-         
       </td>
        <td> 1. PCA <br/> 
-      2. LDA <br/>   </td>
+      2. LDA <br/> </td>
     </tr>
   </tbody>
 </table>
