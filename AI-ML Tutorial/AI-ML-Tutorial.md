@@ -91,7 +91,8 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 #### B. Classification Problem:-
 
 1. When **o/p have fixed no. of categories**. It can be a **Binary-classification problem ** (two o/p as T/F or P/F) or **multi-classification problem** more than two o/p.
-   
+   | Image 1 | 
+   | :--- |
    | <img src="AI-ML-Figures/class.png" width="500" height="350"> |
    | *1. Changes from main to feature branch* |
    
@@ -99,11 +100,13 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 1. **Unlabeled data** (raw inputs without answers). Discover hidden structures, groupings, or relationships.
    
 #### A. Clustering
-
+   | Image 1 | 
+   | :--- |
    | <img src="AI-ML-Figures/clustering.png" width="500" height="350"> |
    | *1.1 If merge used* |
    
 #### B. Dimensionality Reduction
-
+   | Image 1 | 
+   | :--- |
    | <img src="AI-ML-Figures/dim.png" width="500" height="350"> |
    | *1.2 If rebase used* |
