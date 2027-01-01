@@ -70,7 +70,9 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 1. **Labeled data** (inputs paired with correct answers). Predict outcomes or classify new data.
 2. Whenever we are trying to solve any problem in a case of SL in ML. There will be one dependent feature and there can be any no. of independent features.
+   
    | <img src="AI-ML-Figures/SML.png" width="500" height="350"> |
+   
 #### A. Regression Problem:- 
 
 1. When **o/p is a continuous random variable** then it becomes a regression problem.
