@@ -88,7 +88,10 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 | *1.5 Cost-f* | *1.6 Expected and Trure Value should be minimized* |
 | <img src="AI-ML-Figures/J_theta.png" width="500" height="350"> | <img src="AI-ML-Figures/Gradient.png" width="500" height="350"> |
 | 1.7 $J (\theta_1)$ Cal. | 1.8 Gradient Descent (MSE($J(\theta_0,\theta_1))$ Vs $\theta_1$) |
-| <img src="AI-ML-Figures/alpha_learning_rate" width="400" height="350"> | <img src="AI-ML-Figures/local_min.png" width="400" height="350"> |
+
+| Image 1 | Image 2 |
+| :--- | :--- |
+| <img src="AI-ML-Figures/alpha_learning_rate.png" width="400" height="350"> | <img src="AI-ML-Figures/local_min.png" width="400" height="350"> |
 | 1.7 $\alpha$: should be optimum (Not too high/too low) otherwise stuck and will not reach to global Minima | 1.8 Local Minima |
 | <img src="AI-ML-Figures/convg_algo_eq" width="400" height="350"> | <img src="AI-ML-Figures/convg_algo_eq2.png" width="400" height="350"> |
 | 1.7 Convergence Algo | 1.8 Convergence Algo|
