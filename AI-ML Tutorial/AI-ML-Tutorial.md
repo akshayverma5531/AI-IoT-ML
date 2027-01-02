@@ -81,6 +81,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
    **Ans Q1:-** No: The cost function that we use will not give us local minima But in deep learning (DL) technique like ANN (Artificial Neural Network) we have different-different kind of optimisers which will solve this local Minima particular problem.
 3. **Q2:** When will $J(\theta)$ will be stopped ?
+   
     **Ans Q2:-** Conversion of cost-f will be stopped when $J(\theta)$ theta will be very very less. 
 
 | Image 1 | Image 2 |
@@ -95,7 +96,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 | 1.7 $J (\theta_1)$ Cal. | 1.8 Gradient Descent (MSE($J(\theta_0,\theta_1))$ Vs $\theta_1$) |
 | <img src="AI-ML-Figures/alpha_learning_rate.png" width="400" height="350"> | <img src="AI-ML-Figures/local_min.png" width="400" height="350"> |
 | 1.9 $\alpha$: should be optimum (Not too high/too low) otherwise stuck and will not reach to global Minima | 2.0 Local Minima |
-| <img src="AI-ML-Figures/convg_algo_eq.png" width="400" height="350"> | <img src="AI-ML-Figures/convg_algo_eq2.png" width="400" height="350">
+| <img src="AI-ML-Figures/alpha_learning_rate.png" width="350" height="350"> | <img src="AI-ML-Figures/convg_algo_eq2.png" width="350" height="350">
 | 2.1 Convergence Algo | 2.2 Convergence Algo|
 
 
