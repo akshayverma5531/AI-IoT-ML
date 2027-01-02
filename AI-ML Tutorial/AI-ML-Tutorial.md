@@ -86,7 +86,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 
 | Image 1 | Image 2 |
 | :--- | :--- |
-| <img src="AI-ML-Figures/Reg_eg.png" width="500" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="500" height="350"> |
+| <img src="AI-ML-Figures/Reg_eg.png" width="450" height="350"> | <img src="AI-ML-Figures/linear_reg.png" width="550" height="450"> |
 | *1.1 Regression* | *1.2 Linear Regression Model* |
 | <img src="AI-ML-Figures/eq_SL.png" width="500" height="350"> | <img src="AI-ML-Figures/min_solve.png" width="500" height="350"> |
 | 1.3 Straight Line Equation* | *1.4* Mean Squared Error (MSE) |
