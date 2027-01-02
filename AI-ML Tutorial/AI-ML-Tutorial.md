@@ -80,7 +80,8 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 2. **Interview Q1:**: Do you see any local minima in your linear regression 
 
    **Ans Q1:-** No: The cost function that we use will not give us local minima But in deep learning (DL) technique like ANN (Artificial Neural Network) we have different-different kind of optimisers which will solve this local Minima particular problem.
-3. **Q2:** When will $J(\theta)$ will be stopped ?
+
+   **Q2:** When will $J(\theta)$ will be stopped ?
    
     **Ans Q2:-** Conversion of cost-f will be stopped when $J(\theta)$ theta will be very very less. 
 
