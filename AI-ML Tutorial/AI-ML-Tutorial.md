@@ -97,7 +97,7 @@ It is **sub-set of ML**. Main Aim -> **Mimic Human brain**. For the purpose **Mu
 | <img src="AI-ML-Figures/alpha_learning_rate.png" width="400" height="350"> | <img src="AI-ML-Figures/local_min.png" width="400" height="350"> |
 | 1.9 Learning Rate ($\alpha$): should be optimum (Not too high/too low) otherwise stuck and will not reach to global Minima | 2.0 Local Minima |
 | <img src="AI-ML-Figures/Convg_algo_eq" width="350" height="350"> | <img src="AI-ML-Figures/Convg_algo_eq2.png" width="350" height="350">
-| 2.1 Convergence Algo | 2.2 Convergence Algo|
+| 2.1 Convergence Algo. Equation | 2.2 Convergence Algo Equation|
 
 
 
